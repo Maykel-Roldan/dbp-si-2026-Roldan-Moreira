@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo de productos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Catálogo de productos</h1>
+
+    <form id="formulario">
+        <input id="nombre" placeholder="Nombre" required>
+        <input id="precio" type="number" placeholder="Precio" required>
+        <input id="Categoria" placeholder="Categoria" required>
+        <button type="submit">Agregar</button>
+    </form>
+
+    <!-- Buscador de productos -->
+    <h2>Buscar producto</h2>
+    <input id="buscador" placeholder="Nombre del producto">
+    <button onclick="buscarProductos()">Buscar</button>
+    <button onclick="cargarProductos()">Mostrar todos</button>
+
+    <ul id="lista"></ul>
+
+    <script src="app.js"></script>
+</body>
+</html>

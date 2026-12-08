@@ -1,0 +1,157 @@
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #1e293b;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+/* Titulo principal */
+h1 {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #1e293b;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+/* Campos de texto */
+input {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+form input {
+    flex: 1;
+    min-width: 150px;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 4px #2563eb50;
+}
+
+/* Botones generales */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Boton agregar */
+form button {
+    background-color: #16a34a;
+}
+
+form button:hover {
+    background-color: #15803d;
+}
+
+/* Buscador */
+#buscador {
+    width: 40%;
+    margin-bottom: 15px;
+}
+
+/* Boton mostrar todos */
+button[onclick="cargarProductos()"] {
+    background-color: #64748b;
+}
+
+button[onclick="cargarProductos()"]:hover {
+    background-color: #475569;
+}
+
+/* Lista de productos */
+#lista {
+    list-style: none;
+    padding: 0;
+}
+
+/* Cada producto */
+#lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 3px 8px #00000010;
+    transition: 0.2s;
+}
+
+#lista li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px #00000020;
+}
+
+/* Boton eliminar */
+#lista button {
+    background-color: #dc2626;
+    padding: 9px 15px;
+}
+
+#lista button:hover {
+    background-color: #b91c1c;
+}
+
+/* Adaptacion para celulares */
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    #buscador {
+        width: 100%;
+    }
+
+    #lista li {
+        flex-wrap: wrap;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
